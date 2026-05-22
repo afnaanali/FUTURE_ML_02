@@ -1,0 +1,27 @@
+# Virtual Environment
+venv/
+env/
+.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Datasets (These are often too large for GitHub)
+# Only uncomment these if you WANT to ignore your datasets. 
+# For an internship portfolio, uploading the CSVs is fine if they are under 50MB.
+# data/raw/*.csv
+# data/processed/*.csv
+
+# Archived old files
+archive/
+
+# Models (Joblib files can get big, but since ours are small, we'll keep them)
+# models/*.joblib
+
+# OS generated files
+.DS_Store
+Thumbs.db
